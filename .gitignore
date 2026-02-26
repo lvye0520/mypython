@@ -1,0 +1,8 @@
+# IDE
+.idea/
+# Python
+__pycache__/
+*.pyc
+# 虚拟环境
+venv/
+env/
